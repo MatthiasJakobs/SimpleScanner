@@ -1,0 +1,42 @@
+# Gradle
+.gradle/
+build/
+*/build/
+
+# Local configuration
+local.properties
+*.iml
+*.hprof
+
+# Android Studio
+.idea/
+.cxx/
+captures/
+.externalNativeBuild/
+
+# Kotlin/Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Android specific
+*.apk
+*.ap_
+*.aab
+*.keystore
+
+# Generated files
+*.log
+*.tmp
+*.temp
+
+# Files for Jetpack Compose / DataBinding
+bin/
+gen/
+out/
+
+# Misc
+.DS_Store
+*.swp
+
